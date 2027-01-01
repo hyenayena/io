@@ -1,0 +1,22 @@
+{
+	"name": "io",
+	"version": "0.1.0",
+	"category": "io",
+	"description": "Reaches you on every output you have when work needs your answer, and waits for it without end",
+	"deviations": {
+		"skills": "its three commands need no lesson, and a skill costs tokens in every chat"
+	},
+	"runtime": "node",
+	"entry": "src/index.ts",
+	"host": "^0.11.7",
+	"dependencies": {
+		"core": {
+			"source": "core",
+			"version": "^0.23.35"
+		},
+		"chat": {
+			"source": "chat",
+			"version": "^0.7.69"
+		}
+	}
+}
